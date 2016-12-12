@@ -18,7 +18,7 @@ Also note that Material Components are better suited to be used in responsive fo
 * Radio
 * Select
 * Switch
-* Tab panel
+* [Tab panel](https://github.com/Servoy/angularmaterial/wiki/Tab-Panel)
 * Text area
 
 # Material Components and Form Designer
